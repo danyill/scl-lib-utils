@@ -1,0 +1,9 @@
+node_modules
+coverage
+dist
+doc
+
+.vscode
+.idea
+*.log
+*.tsbuildinfo
